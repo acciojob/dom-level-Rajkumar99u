@@ -5,9 +5,9 @@ let element = document.getElementById('level')
 
 let count = 0
 
-while(element !== Null)
+while(element !== null)
 	{
 		count++
 		element = element.parentElement
 	}
-alert("THe level of the element is: "+(count))
+alert("The level of the element is: "+(count))
