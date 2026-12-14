@@ -10,4 +10,4 @@ while(element !== Null)
 		count++
 		element = element.parentElement
 	}
-alert("THe level of the element is: "+(count-1))
+alert("THe level of the element is: "+(count))
